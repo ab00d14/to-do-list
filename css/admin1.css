@@ -1,0 +1,228 @@
+/* === إعدادات عامة === */
+body {
+    font-family: "Cairo", sans-serif;
+    background: #f2f4f7;
+    margin: 0;
+    padding: 0;
+}
+
+/* === شريط التنقل (Navbar) === */
+nav {
+    background: #2b2d42;
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* === حاوية لوحة التحكم === */
+.admin-dashboard {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.admin-dashboard h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.admin-dashboard h3 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* === الرسائل === */
+.success-msg {
+    background: #dff7df;
+    color: #0d8c0d;
+    border: 1px solid #93dd93;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.error-msg {
+    background: #ffe0e0;
+    color: #d00000;
+    border: 1px solid #ff9b9b;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* === جدول المستخدمين === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th {
+    background: #2b2d42;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover {
+    background: #f5f5f5;
+}
+
+.action-btn {
+    padding: 6px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.edit-btn {
+    background: #0077cc;
+}
+
+.edit-btn:hover {
+    background: #005fa3;
+}
+
+.delete-btn {
+    background: #d90429;
+}
+
+.delete-btn:hover {
+    background: #b10320;
+}
+
+/* === نموذج إضافة/تعديل المستخدم === */
+.form-card {
+    margin-top: 25px;
+    background: #fbfbfb;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form label {
+    font-weight: bold;
+    color: #222;
+}
+
+form input[type="text"],
+form input[type="password"] {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #2b2d42;
+}
+
+/* مربع الأدمن */
+form input[type="checkbox"] {
+    transform: scale(1.2);
+    margin-right: 6px;
+}
+
+/* زر الإرسال */
+form button {
+    margin-top: 10px;
+    padding: 12px;
+    background: #2b2d42;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #3c3f5c;
+}
+
+/* عند دخول وضع تعديل المستخدم */
+.edit-mode {
+    border-left: 6px solid #0077cc;
+    background: #eef5ff;
+}
+
+/* === كارد آخر إضافة === */
+.last-added-card {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+    gap: 15px;
+    border-left: 6px solid #2b2d42;
+}
+
+.last-added-card .card-icon {
+    font-size: 40px;
+    background: #2b2d42;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.last-added-card .card-info h4 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.last-added-card .card-info p {
+    margin: 5px 0;
+    font-size: 20px;
+    color: #000;
+}
+
+.last-added-card .card-info span {
+    color: #555;
+    font-size: 14px;
+}
+
+/* === Footer === */
+footer {
+    background: #2b2d42;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+    color: white;
+    font-size: 14px;
+}
